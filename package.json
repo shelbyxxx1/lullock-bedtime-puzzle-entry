@@ -1,0 +1,13 @@
+{
+  "name": "lullock-winding-music-box",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.ts",
+    "test": "node --test tests/mechanics.mjs && node tests/check-entry.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "shots": "node tests/browser.mjs --shots",
+    "package": "node main.ts"
+  }
+}

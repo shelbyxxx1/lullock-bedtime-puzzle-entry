@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090b1d">
+    <link rel="icon" href="data:,">
+    <title>Lullock: the winding music box</title>
+    <style>
+      :root { color-scheme: dark; background: #090b1d; }
+      * { box-sizing: border-box; }
+      html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #090b1d; }
+      body { font-family: Georgia, "Times New Roman", serif; }
+      canvas { display: block; width: 100vw; height: 100vh; touch-action: none; outline: none; }
+      .quiet-button { position: fixed; z-index: 1; right: 5.5vw; padding: 12px 0 12px 18px; border: 0; background: transparent; color: #d9c9ab; cursor: pointer; font: 18px Georgia, "Times New Roman", serif; opacity: 0.8; transition: color 1s, opacity 1s; }
+      .quiet-button:hover, .quiet-button:focus-visible { color: #f0e3c9; opacity: 1; }
+      .quiet-button:focus-visible { outline: 1px solid #a5967a; outline-offset: 4px; border-radius: 3px; }
+      #sound-toggle { top: 4.8vh; }
+      #rewind { bottom: 4.5vh; }
+      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+      body.resting .quiet-button { color: #b9af99; opacity: 0.65; }
+      body.preview .quiet-button { transition: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="lullock" tabindex="0" aria-label="Lullock winding music box puzzle" aria-describedby="instructions status"></canvas>
+    <button id="sound-toggle" class="quiet-button" type="button" aria-pressed="true" aria-label="Turn sound off">sound on</button>
+    <button id="rewind" class="quiet-button" type="button">wind again</button>
+    <p id="instructions" class="sr-only">Select a band with 1, 2, 3, or Tab. Drag left or right, or nudge with the arrow keys, to place each gold pin beneath its comb tooth. R winds again. S toggles sound. There is no time limit.</p>
+    <p id="status" class="sr-only" role="status" aria-live="polite">Three bands waiting. Take your time.</p>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
