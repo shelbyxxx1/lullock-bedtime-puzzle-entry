@@ -1,0 +1,8 @@
+submission_id: 01a22539-9fa0-707b-9f77-10f8c69626b4
+title: Lullock: the winding music box
+competition: u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95
+commit: cb95ab50df11739b8d1b8813ae66be885cc458fa
+submitted_at_utc: 2026-11-29T02:54:23Z
+round: counts from round 1 of 3 (cutoff 2026-11-29T12:12:44Z = 19:12 WIB)
+source_bundle_sha256: 037257217ce31bd6ac36ec5707de58eb6964f3146cc0fcf71e690df5579a2bd8
+wallet: GuDvetX74pFWztePSSoumXTDuSVkGhFR6aJFTZ7vFjBn
